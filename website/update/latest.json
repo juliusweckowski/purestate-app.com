@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "version": "0.62.99",
-  "date": "2026-11-21",
-  "zipUrl": "https://purestate-app.com/update/Purestate-Windows-v0.62.99.zip",
-  "zipSize": 1444048,
-  "zipSha256": "26c566d4935463e1d2e83ccf48e243b2769c8b1b2fe5379de173558c0201006a",
-  "notes": "\u2022 Lernmodus auf allen gekoppelten Ger\u00e4ten."
+  "version": "0.62.100",
+  "date": "2026-11-23",
+  "zipUrl": "https://purestate-app.com/update/Purestate-Windows-v0.62.100.zip",
+  "zipSize": 1451753,
+  "zipSha256": "60fdf45ae651732bfeb0e8a676f2e5aa0bf5f0c775d0b6b65cfaf4cb00cbdd2a",
+  "notes": "\u2022 Tray bleibt bei eingeschaltetem Abgleich an."
 }

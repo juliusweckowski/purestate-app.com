@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "version": "0.62.101",
-  "date": "2026-12-01",
-  "zipUrl": "https://purestate-app.com/update/Purestate-Windows-v0.62.101.zip",
-  "zipSize": 1456924,
-  "zipSha256": "07298c494fd3638cec72128057d92831e374a8f8352a40f92e383c1a539a6235",
-  "notes": "\u2022 Pausieren geht nur noch im Fenster f\u00fcr Lockerungen.\n\u2022 \u201eErlaubte Webseiten\u201c gibt es nicht mehr."
+  "version": "0.62.102",
+  "date": "2026-12-06",
+  "zipUrl": "https://purestate-app.com/update/Purestate-Windows-v0.62.102.zip",
+  "zipSize": 1476107,
+  "zipSha256": "322c80f483f55039a811d61840c90eadc104fa02207559c9206c773894059f9f",
+  "notes": "\u2022 Neues Modul f\u00fcr KI-Bild-Seiten.\n\u2022 civitai.red gesperrt."
 }

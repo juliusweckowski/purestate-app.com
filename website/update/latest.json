@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "version": "0.62.102",
-  "date": "2026-12-06",
-  "zipUrl": "https://purestate-app.com/update/Purestate-Windows-v0.62.102.zip",
-  "zipSize": 1476107,
-  "zipSha256": "322c80f483f55039a811d61840c90eadc104fa02207559c9206c773894059f9f",
-  "notes": "\u2022 Neues Modul f\u00fcr KI-Bild-Seiten.\n\u2022 civitai.red gesperrt."
+  "version": "0.62.103",
+  "date": "2026-12-13",
+  "zipUrl": "https://purestate-app.com/update/Purestate-Windows-v0.62.103.zip",
+  "zipSize": 1476495,
+  "zipSha256": "86702400dcf36bbdd442877eb6b8164c58ce134606a7d2602c5f2ae4a30749fd",
+  "notes": "\u2022 Kein festes Ende der Programmfassung mehr.\n\u2022 Ein Freischaltcode verk\u00fcrzt die Lizenz nie.\n\u2022 Die Warnung vor dem Lizenzende \u00f6ffnet vorn.\n\u2022 Purestates Uhr verliert keine Zeit mehr.\n\u2022 Die Deinstallation entfernt den Programmordner wieder ganz."
 }
